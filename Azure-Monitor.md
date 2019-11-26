@@ -1,14 +1,12 @@
 # Azure Monitor
 
-* Collect, analyse and act on telemetry data and log from your Azure and on-premises environments
-
+* Collect, analyse and act on **telemetry data** and **log** from Azure and on-premises environments
 * Store and analyse all telemetry date in a centralised store.
-
 * Help one to understand how applications perform and pro-actively identify issues affecting them.
 
 ## How to Use?
 
-* Detect and diagnose application  and dependencies with Application Insights
+* Detect and diagnose application and dependencies with Application Insights
 
 * Capture and correlate infrastructure problems with Azure Monitor for VMs and Monitor for Containers
 
